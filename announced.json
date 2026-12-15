@@ -21,7 +21,8 @@
     "status": "seeded"
   },
   "/blogs/ai-feudal-no-need-copy/": {
-    "status": "sending"
+    "broadcast_id": 27672331,
+    "status": "scheduled"
   },
   "/blogs/ai-feudal-novel/": {
     "status": "seeded"
